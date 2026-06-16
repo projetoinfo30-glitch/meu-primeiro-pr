@@ -14,7 +14,7 @@ python calculadora.py
 ## Funcionalidades
 
 - Soma de dois números
-- Subtraçao de dois números
+- Subtração de dois números
 - Multiplicação de dois números
 - Divisão de dois números
 
